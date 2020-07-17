@@ -49,3 +49,7 @@ Also now you can receive the notification in telegram and slack:
 ![telegram](https://user-images.githubusercontent.com/68299661/87822156-a7cc3f00-c879-11ea-9dba-d90eaaef8aec.png)
 
 ![slack](https://user-images.githubusercontent.com/68299661/87822070-89664380-c879-11ea-86fb-631be4affcc9.png)
+
+7. Next, you can use the serialized data that send to your collector for visualizing, for example in ELK:
+
+![risinformerELK](https://user-images.githubusercontent.com/68299661/87822527-49ec2700-c87a-11ea-8b86-e275b2fead12.png)  
