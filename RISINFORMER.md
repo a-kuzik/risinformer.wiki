@@ -34,3 +34,11 @@ Here is some example:
 5. In additional you should check that the ```prefixes.json``` file was created:
 
 ```ls -l /opt/risinformer/ | grep prefixes```
+
+6. All right. Now you can run the main script:
+
+```sudo python3 risinformer.py```
+
+, and if the options ```debug``` has ```True``` state, you can see the output on your terminal:
+
+
