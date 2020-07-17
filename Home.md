@@ -19,5 +19,3 @@ This process is very easy. You just need to run the setup.py script and answer f
 
 ```sudo python3 setup.py```
 
-
-![setup_py](https://user-images.githubusercontent.com/68299661/87784154-6ff3d600-c83e-11ea-9d73-7418d0581a2f.png)
