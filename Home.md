@@ -19,5 +19,5 @@ This process is very easy. You just need to run the setup.py script and answer f
 
 ```sudo python3 setup.py```
 
-Don't worry, setup.py just make two files only, ```config.yaml``` and ```prefixes.json``` :-)
+Don't worry, the setup.py just will make two files only, ```config.yaml``` and ```prefixes.json``` :-)
 
