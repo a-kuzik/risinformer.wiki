@@ -42,4 +42,4 @@ Here is some example:
 
 , and if the options ```debug``` has ```True``` state, you can see the output on your terminal:
 
-
+![stdout](https://user-images.githubusercontent.com/68299661/87820388-abaa9200-c876-11ea-80ef-3dfb16bf9b3f.png)
