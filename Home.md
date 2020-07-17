@@ -22,3 +22,11 @@ This process is very easy. You just need to run the setup.py script and answer f
 Don't worry, the setup.py just will make two files only, ```config.yaml``` and ```prefixes.json``` :-)
 
 ![setup_py](https://user-images.githubusercontent.com/68299661/87814444-6e410700-c86c-11ea-8332-99f4c69f21d9.png)
+
+Sorry for private ASNs in example, I wouldn't like to link this project with my current company where I'm working now...
+
+4. In the next step you should correct the ```config.yaml``` file with adding information for sending notification to slack or telegram channel (the both is possible):
+
+Here is some example:
+
+![config](https://user-images.githubusercontent.com/68299661/87815365-24f1b700-c86e-11ea-8527-36d186cfb67b.png)
