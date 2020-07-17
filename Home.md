@@ -11,4 +11,5 @@ This process is very easy. You just need to run the setup.py script and answer f
 ```sudo git clone https://github.com/a-kuzik/risinformer.git```
 3. Run ```setup.py``` script:
 ```cd risinformer/```
+
 ```sudo python3 setup.py```
