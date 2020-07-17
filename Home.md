@@ -21,3 +21,4 @@ This process is very easy. You just need to run the setup.py script and answer f
 
 Don't worry, the setup.py just will make two files only, ```config.yaml``` and ```prefixes.json``` :-)
 
+![setup_py](https://user-images.githubusercontent.com/68299661/87814444-6e410700-c86c-11ea-8332-99f4c69f21d9.png)
