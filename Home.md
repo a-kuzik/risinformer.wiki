@@ -6,10 +6,13 @@ This small project is not a new idea. Unlike the [bgpalerter](https://github.com
 * Installation
 This process is very easy. You just need to run the setup.py script and answer for all questions. More detailed examples are below.
 1. Create the directory on your host for installing all scripts:
+
 ```cd /opt/```
 2. Download scripts from repository:
+
 ```sudo git clone https://github.com/a-kuzik/risinformer.git```
 3. Run ```setup.py``` script:
+
 ```cd risinformer/```
 
 ```sudo python3 setup.py```
