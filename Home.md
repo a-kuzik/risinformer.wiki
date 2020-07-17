@@ -29,4 +29,3 @@ Sorry for private ASNs in example, I wouldn't like to link this project with my 
 
 Here is some example:
 
-![config](https://user-images.githubusercontent.com/68299661/87816002-41daba00-c86f-11ea-9ab2-c807c0ec0938.png)
