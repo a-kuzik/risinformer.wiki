@@ -43,3 +43,9 @@ Here is some example:
 , and if the options ```debug``` has ```True``` state, you can see the output on your terminal:
 
 ![stdout](https://user-images.githubusercontent.com/68299661/87820388-abaa9200-c876-11ea-80ef-3dfb16bf9b3f.png)
+
+Also now you can receive the notification in telegram and slack:
+
+![telegram](https://user-images.githubusercontent.com/68299661/87822156-a7cc3f00-c879-11ea-9dba-d90eaaef8aec.png)
+
+![slack](https://user-images.githubusercontent.com/68299661/87822070-89664380-c879-11ea-86fb-631be4affcc9.png)
