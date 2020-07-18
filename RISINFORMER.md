@@ -42,7 +42,7 @@ Here is some example:
 
 , and if the options ```debug``` has ```True``` state, you can see the output on your terminal:
 
-![stdout](https://user-images.githubusercontent.com/68299661/87820388-abaa9200-c876-11ea-80ef-3dfb16bf9b3f.png)
+![stdout_1](https://user-images.githubusercontent.com/68299661/87857882-c8a49b00-c932-11ea-9111-a8e024224907.png)
 
 Also now you can receive the notification in telegram and slack:
 
