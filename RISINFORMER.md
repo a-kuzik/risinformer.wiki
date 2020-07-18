@@ -24,13 +24,12 @@ Don't worry, the setup.py just will make two files only, ```config.yaml``` and `
 
 ![setup_py](https://user-images.githubusercontent.com/68299661/87814444-6e410700-c86c-11ea-8332-99f4c69f21d9.png)
 
-Sorry for private ASNs in example.
 
 4. In the next step you should correct the ```config.yaml``` file with adding information for sending notification to slack or telegram channel (the both is possible):
 
 Here is some example:
 
-![config_1](https://user-images.githubusercontent.com/68299661/87816389-e3faa200-c86f-11ea-85f5-3290c9cd9d67.png)
+![config_2](https://user-images.githubusercontent.com/68299661/87858141-75cbe300-c934-11ea-9caf-1eee06cf43d2.png)
 
 5. In additional you should check that the ```prefixes.json``` file was created:
 
